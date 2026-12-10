@@ -292,6 +292,7 @@ Tooling built around an engagement, not a pipeline stage - recon, cracking, emul
 
 ### AI and LLM Security
 
+- [AI Code Security Gate](https://github.com/mohedwa1234-rgb/ai-code-security-gate) - Pre-merge scanner for AI-generated code that returns PASS/WARN/FAIL verdicts and blocks leaked secrets and injections before merge.
 - [DeepTeam](https://github.com/confident-ai/deepteam) - Open-source framework for red-teaming LLM applications and agents against common attack vectors.
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner (maintained by NVIDIA) that probes models for prompt injection, hallucination, jailbreaks, and data leakage.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Toolkit for adding programmable guardrails to LLM-based conversational systems to control input, output, and dialogue behavior.
