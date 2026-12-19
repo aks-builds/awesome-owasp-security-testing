@@ -191,6 +191,7 @@ Companion coverage here is thin on purpose: most threat-modeling tooling already
 - [Commix](https://github.com/commixproject/commix) - Automated tool for detecting and exploiting OS command injection vulnerabilities in web applications.
 - [Dalfox](https://github.com/hahwul/dalfox) - Go-based scanner that crawls and probes live web applications for XSS and related parameter-injection vulnerabilities, built for CI automation.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory, and Kubernetes, orchestrating offensive tools as an MCP host with proof of exploitation and a local privacy gateway.
+- [es-chromium](https://eyalsec.com/tools/es-chromium) - Free hosted DOM XSS scan by EyalSec that places a marker in the URL, referrer, and messages and reports where it reaches HTML or script; proprietary, no account needed.
 - [Jaeles](https://github.com/jaeles-project/jaeles) - Signature-based web application scanning framework that executes customizable YAML detection rules at scale.
 - [Nikto](https://github.com/sullo/nikto) - Long-running open-source web server scanner that tests for outdated software and common misconfigurations.
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Fast, template-based vulnerability scanner driven by a large community template library.
